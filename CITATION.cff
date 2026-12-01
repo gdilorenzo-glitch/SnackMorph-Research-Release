@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software and its associated article when published."
+title: "SnackMorph Research"
+type: software
+authors:
+  - family-names: Di Lorenzo
+    given-names: Gianfranco
+    affiliation: University of Salerno
+  - family-names: Marra
+    given-names: Francesco
+    affiliation: University of Salerno
+version: 1.0.0
+license: AGPL-3.0-only
+abstract: "Python tools for multiscale characterisation of expanded snacks from controlled JPEG photographs and X-ray micro-CT volumes with supplied regions of interest."
+keywords:
+  - food engineering
+  - image analysis
+  - expanded snacks
+  - micro-computed tomography

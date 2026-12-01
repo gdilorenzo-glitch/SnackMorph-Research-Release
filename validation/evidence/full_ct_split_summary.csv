@@ -1,0 +1,3 @@
+split,volumes,slices,median_absolute_porosity_error_pp,maximum_absolute_porosity_error_pp,median_volume_slice_MAE_pp,worst_slice_error_pp
+development,10,990,0.04932671034717181,14.423076923076922,0.04489832007710433,100.0
+test,20,1980,0.0167524676650814,10.34983407079646,0.019577449255670787,100.0

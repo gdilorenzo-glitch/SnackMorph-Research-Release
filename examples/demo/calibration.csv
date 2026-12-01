@@ -1,0 +1,4 @@
+lotto,t_gg,tecnologia,potenza,tau,d_ini,d_fin_cal
+DEMO,15,MW,40,0.4,6.5,9.0
+DEMO,15,MW,60,0.4,6.5,9.5
+DEMO,15,MW,80,0.4,6.5,10.0

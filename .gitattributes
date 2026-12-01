@@ -1,0 +1,5 @@
+# Preserve byte-level fingerprints across Windows and Linux checkouts.
+src/** -text
+tests/** -text
+examples/** -text
+validation/generators/** -text

@@ -1,0 +1,9 @@
+SnackMorph Research
+Copyright (C) 2026 Gianfranco Di Lorenzo and Francesco Marra
+SPDX-License-Identifier: AGPL-3.0-only
+
+The original software and accompanying documentation in this version are licensed
+under the GNU Affero General Public License, version 3 only; see LICENSE.txt.
+This notice does not change the licences of third-party components or dependencies,
+or revoke any validly granted rights under previous versions.
+No rights in third-party materials are granted by this notice.

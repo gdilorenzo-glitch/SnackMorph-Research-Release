@@ -1,0 +1,24 @@
+{
+  "python": "3.13.5",
+  "split": "test",
+  "pilot": false,
+  "interpretation": "Replay of historical geometry split, not independent validation",
+  "code_sha256": {
+    "src/snackmorph/__init__.py": "1803bcc3d13ae0d1e9aada7f6fc13841ae0da3544c1f0f55797d2a665eddaf50",
+    "src/snackmorph/__main__.py": "efc4a92975e29b0fa799675b02ed0254bf9edccbeec26b543e475115ac86c6d8",
+    "src/snackmorph/jpeg.py": "3c1562680220ec4bae2dd14ff73037da94f00bdc72007bb6d2bc2019b64f9da4",
+    "src/snackmorph/verification.py": "61c430f93eb5a20f4deb43041f6c9b6e7fda52905d8914887d921a29ae7245e2",
+    "src/snackmorph/vox.py": "c1211aa2f0817e31fb943cbdd17a83e3550f5705ace4fe119d4211abbaa55aba",
+    "src/snackmorph/workflows.py": "e222ec5a11b0b0c3f0f0798edaea25895a312d5eb27224c7c98ad62d840a7084",
+    "validation/run_research_benchmark.py": "63840f215d666a635470fbc8c060f2e28f3cf77447f53798cac0005f08efab9f",
+    "validation/generators/generate_jpeg.py": "9e235ce30c4ca4e1eaa62c6d5842aca0a6b3f4fc43091498d117072ea1bf9107",
+    "validation/generators/generate_vox.py": "e2eb71bcdf3db7cda96ccf48f3b9d6f93c4fb335ce423e62ceb881fbdcf99646"
+  },
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "scikit-image": "0.26.0",
+  "opencv-python-headless": "4.13.0.92",
+  "scikit-learn": "1.8.0",
+  "Pillow": "12.3.0"
+}

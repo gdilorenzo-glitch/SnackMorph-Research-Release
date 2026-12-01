@@ -1,0 +1,23 @@
+{
+  "examples/demo/calibration.csv": "024317cac76c6b45b897d1832e5bbec0363303387dab1093671db693c5a03663",
+  "examples/demo/demo.jpg": "a9fead9c80d0b14d5f93d432e38d83d4ba20ce7410c89c9204c3fce28a807410",
+  "examples/demo/demo.vox": "173078d421bfb19d8fdb08c95ca18189d1fbbf9a35965a521b0a3b18e2882402",
+  "examples/demo/layout.json": "8ee101756f318010db3036b67b75ca9a07965ca481b6148f33a07034ab51418f",
+  "examples/demo/roi.npy": "e90d85badc4452ea75681a2387c4c196145b6cc62f035caf6864892b1e258ccf",
+  "examples/demo/truth.json": "cf14d24e47198ae278a6bd9dd079e932ca429d2bff9e4e735e6f25cad9fc234d",
+  "src/snackmorph/__init__.py": "27e8febb48ada44153ea2add9969a2c50a9831a74d9755fdd53c549a888b1cc2",
+  "src/snackmorph/__main__.py": "2793ffefcb65ad7a8e4b15e55ce7599a7abb4856ebb1653c4b9d4274fb9592eb",
+  "src/snackmorph/jpeg.py": "3c1562680220ec4bae2dd14ff73037da94f00bdc72007bb6d2bc2019b64f9da4",
+  "src/snackmorph/verification.py": "61c430f93eb5a20f4deb43041f6c9b6e7fda52905d8914887d921a29ae7245e2",
+  "src/snackmorph/vox.py": "8e5281b66cc79bc07cc14b81b3861da9ced0af0def01416c56766fd60397fda8",
+  "src/snackmorph/workflows.py": "f55fafb93c9f0a46012cd0d8e4536da9ddf3f797686494f69fddae668b44bad4",
+  "tests/test_calibrated.py": "95b29ed21f9f2bbaa875426846cbdb5b7aebc542b8dc3742afd868ec976c4d8f",
+  "tests/test_core.py": "03c6b319b92c54b36050326b0e9eb85d6959d6c9c3f1973e10a528ecfdfca5fb",
+  "tests/test_end_to_end.py": "daf561b9d54f628a0dc35c9b918ba11d7909ebb61661020cd36a4507d7aa3b8d",
+  "tests/test_jpeg.py": "f4bb71951b73d129c27f4c7a865cb0e775e66a87e53bd7181b1aaebc347c6d25",
+  "tests/test_scope.py": "dd0bee1d3caa5cf3d97dc548dca8d25735783a2761f54ece8fb62d2dbaf4965f",
+  "tests/test_size_threshold.py": "08fcf4c2038f7a12c2b54d9e57a950e5f6cd4b59d1f5261508ac61d5b691f965",
+  "validation/generators/generate_jpeg.py": "9e235ce30c4ca4e1eaa62c6d5842aca0a6b3f4fc43091498d117072ea1bf9107",
+  "validation/generators/generate_vox.py": "e2eb71bcdf3db7cda96ccf48f3b9d6f93c4fb335ce423e62ceb881fbdcf99646",
+  "validation/generators/requirements.txt": "f793676a40e71a12c2d9066d4f2e342bf5d920a971a725519c00ed500c4231ed"
+}

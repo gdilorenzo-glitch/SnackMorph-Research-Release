@@ -1,0 +1,261 @@
+{
+  "metrics": {
+    "jpeg_images": 60,
+    "jpeg_matched": 2154,
+    "jpeg_expected": 2160,
+    "jpeg_fits_returned": 1076,
+    "jpeg_expected_fits": 1080,
+    "chords": 49542,
+    "diameter_MAE_mm": 0.03311035403714221,
+    "diameter_signed_error_mm": 0.03282216343188263,
+    "median_absolute_relative_ED_error_pct": 3.635775328624401,
+    "maximum_absolute_relative_ED_error_pct": 16.26797676328051,
+    "median_deltaE76": 0.582046067762633,
+    "known_ROI_volumes": 20,
+    "known_ROI_completed": 20,
+    "median_pore_Dice": 0.9976001512524895,
+    "minimum_pore_Dice": 0.9332418571943124,
+    "median_absolute_porosity_error_pp": 0.016752467665078624,
+    "maximum_absolute_porosity_error_pp": 10.34983407079646,
+    "correct_component_counts": 18,
+    "median_absolute_relative_pore_thickness_error_pct": 8.117643508860715
+  },
+  "jpeg_table": [
+    {
+      "variant": "clean",
+      "expected": 432,
+      "matched": 432,
+      "median_dice": 1.0,
+      "median_absolute_relative_ED_error_pct": 2.752325239043887,
+      "median_deltaE76": 0.45231211259103155
+    },
+    {
+      "variant": "illumination",
+      "expected": 432,
+      "matched": 432,
+      "median_dice": 0.9978444785140141,
+      "median_absolute_relative_ED_error_pct": 3.0832885839698694,
+      "median_deltaE76": 2.6908734851403926
+    },
+    {
+      "variant": "jpeg55",
+      "expected": 432,
+      "matched": 432,
+      "median_dice": 0.9961584867070645,
+      "median_absolute_relative_ED_error_pct": 3.410185662258691,
+      "median_deltaE76": 0.8360841655980684
+    },
+    {
+      "variant": "resize50",
+      "expected": 432,
+      "matched": 431,
+      "median_dice": 0.9938612622661704,
+      "median_absolute_relative_ED_error_pct": 7.131625920934524,
+      "median_deltaE76": 0.5843342490934887
+    },
+    {
+      "variant": "resize75",
+      "expected": 432,
+      "matched": 427,
+      "median_dice": 0.9984400836920353,
+      "median_absolute_relative_ED_error_pct": 4.029613041619724,
+      "median_deltaE76": 0.45231211259103155
+    }
+  ],
+  "criteria": [
+    {
+      "criterion": "JPEG match fraction",
+      "observed": 0.9972222222222222,
+      "operator": ">=",
+      "limit": 0.98,
+      "passed": true
+    },
+    {
+      "criterion": "clean median Dice",
+      "observed": 1.0,
+      "operator": ">=",
+      "limit": 0.95,
+      "passed": true
+    },
+    {
+      "criterion": "clean median absolute relative ED error (%)",
+      "observed": 2.752325239043887,
+      "operator": "<=",
+      "limit": 10.0,
+      "passed": true
+    },
+    {
+      "criterion": "illumination median Dice",
+      "observed": 0.9978444785140141,
+      "operator": ">=",
+      "limit": 0.95,
+      "passed": true
+    },
+    {
+      "criterion": "illumination median absolute relative ED error (%)",
+      "observed": 3.0832885839698694,
+      "operator": "<=",
+      "limit": 10.0,
+      "passed": true
+    },
+    {
+      "criterion": "jpeg55 median Dice",
+      "observed": 0.9961584867070645,
+      "operator": ">=",
+      "limit": 0.95,
+      "passed": true
+    },
+    {
+      "criterion": "jpeg55 median absolute relative ED error (%)",
+      "observed": 3.410185662258691,
+      "operator": "<=",
+      "limit": 10.0,
+      "passed": true
+    },
+    {
+      "criterion": "resize50 median Dice",
+      "observed": 0.9938612622661704,
+      "operator": ">=",
+      "limit": 0.95,
+      "passed": true
+    },
+    {
+      "criterion": "resize50 median absolute relative ED error (%)",
+      "observed": 7.131625920934524,
+      "operator": "<=",
+      "limit": 10.0,
+      "passed": true
+    },
+    {
+      "criterion": "resize75 median Dice",
+      "observed": 0.9984400836920353,
+      "operator": ">=",
+      "limit": 0.95,
+      "passed": true
+    },
+    {
+      "criterion": "resize75 median absolute relative ED error (%)",
+      "observed": 4.029613041619724,
+      "operator": "<=",
+      "limit": 10.0,
+      "passed": true
+    },
+    {
+      "criterion": "VOX median pore Dice",
+      "observed": 0.9976001512524895,
+      "operator": ">=",
+      "limit": 0.9,
+      "passed": true
+    },
+    {
+      "criterion": "VOX median absolute porosity error (percentage points)",
+      "observed": 0.016752467665078624,
+      "operator": "<=",
+      "limit": 1.0,
+      "passed": true
+    }
+  ],
+  "criteria_passed": 13,
+  "criteria_total": 13,
+  "comparison": {
+    "jpeg_metrics.csv": {
+      "rows": 2160,
+      "jointly_finite_numeric_entries": 34485,
+      "max_absolute_difference": 0.0,
+      "numeric_columns": [
+        "dice",
+        "iou",
+        "pred_row",
+        "pred_col",
+        "length_mm",
+        "length_ref_mm",
+        "ED",
+        "ED_ref",
+        "centre_mm",
+        "centre_ref_mm",
+        "L",
+        "a",
+        "b",
+        "L_ref",
+        "a_ref",
+        "b_ref",
+        "deltaE76",
+        "Pk",
+        "Pk_ref",
+        "Le",
+        "Le_ref",
+        "R2"
+      ],
+      "other_equal_columns": [
+        "group",
+        "split",
+        "variant",
+        "family",
+        "matched",
+        "geometry_ok",
+        "colour_ok",
+        "fit_ok",
+        "cell_correct",
+        "pred_object",
+        "orientation_reversed"
+      ]
+    },
+    "jpeg_widths.csv": {
+      "rows": 49542,
+      "jointly_finite_numeric_entries": 148626,
+      "max_absolute_difference": 0.0,
+      "numeric_columns": [
+        "width_mm",
+        "width_ref_mm",
+        "dice"
+      ],
+      "other_equal_columns": [
+        "group",
+        "split",
+        "variant",
+        "family"
+      ]
+    },
+    "vox_metrics.csv": {
+      "rows": 20,
+      "jointly_finite_numeric_entries": 388,
+      "max_absolute_difference": 0.0,
+      "numeric_columns": [
+        "pitch_um",
+        "porosity_total_ref",
+        "porosity_open_ref",
+        "porosity_closed_ref",
+        "roi_mm3_ref",
+        "components_ref",
+        "roi_dice",
+        "roi_mm3",
+        "solid_dice",
+        "pore_dice",
+        "open_dice",
+        "closed_dice",
+        "threshold",
+        "porosity_total",
+        "porosity_open",
+        "porosity_closed",
+        "components",
+        "pore_thickness_ref_um",
+        "pore_thickness_um",
+        "pore_thickness_eval_voxels",
+        "wall_thickness_ref_um",
+        "wall_thickness_um",
+        "wall_thickness_eval_voxels"
+      ],
+      "other_equal_columns": [
+        "group",
+        "split",
+        "variant",
+        "family",
+        "read_ok",
+        "status"
+      ]
+    }
+  },
+  "jointly_finite_numeric_entries": 183499,
+  "maximum_absolute_difference": 0.0,
+  "interpretation": "Regression of the historical geometry split, not independent validation. Numeric entries include reference values; identifiers and runtimes are excluded."
+}
