@@ -1,0 +1,69 @@
+SnackMorph Research v1.0.0 — synthetic data licence
+SPDX-License-Identifier: CC-BY-4.0 (only for the listed data files)
+Attribution: Gianfranco Di Lorenzo and Francesco Marra, SnackMorph Research v1.0.0 (2026).
+
+The original synthetic data and original numerical reference tables identified in
+the explicit inventory below are licensed under the Creative Commons Attribution
+4.0 International Public License (CC BY 4.0), to the extent that the licensors
+hold the rights granted under that licence.
+
+Licence: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+Source: https://github.com/gdilorenzo-glitch/SnackMorph-Research-Release
+
+When sharing or adapting the licensed material, provide appropriate credit,
+a licence link and an indication of changes, as required by CC BY 4.0.
+The licence permits commercial reuse. The licence does not imply endorsement.
+
+Scope: only the 40 files listed below, identified by repository-relative path
+and SHA-256 at the time of this notice. The hashes identify the original files;
+they do not restrict lawful adaptations under CC BY 4.0. Synthetic generators,
+executable code, tests, scripts and software documentation remain AGPL-3.0-only
+(LICENSE.txt). Logs, environment records and technical provenance manifests
+are not included in this separate data licence. Third-party materials retain
+their own terms. No rights in the Master distribution, experimental datasets,
+experimental images, CT volumes, manuscript figures or other reserved material
+are granted by this notice. The synthetic demo VOX file IS included as expressly
+listed below; experimental CT volumes are not.
+
+Inventory (SHA-256  repository-relative path):
+024317cac76c6b45b897d1832e5bbec0363303387dab1093671db693c5a03663  examples/demo/calibration.csv
+a9fead9c80d0b14d5f93d432e38d83d4ba20ce7410c89c9204c3fce28a807410  examples/demo/demo.jpg
+173078d421bfb19d8fdb08c95ca18189d1fbbf9a35965a521b0a3b18e2882402  examples/demo/demo.vox
+8ee101756f318010db3036b67b75ca9a07965ca481b6148f33a07034ab51418f  examples/demo/layout.json
+e90d85badc4452ea75681a2387c4c196145b6cc62f035caf6864892b1e258ccf  examples/demo/roi.npy
+cf14d24e47198ae278a6bd9dd079e932ca429d2bff9e4e735e6f25cad9fc234d  examples/demo/truth.json
+6570c19dece333bcac1c1d4145420cea4f3db0b7a44d6a5b5b01d4e15da6729c  validation/evidence/background_correction.csv
+9a22ebbff925241394e13f0dba5e15d16d238d54d5bce7cf8b0f981e37b52244  validation/evidence/background_summary.csv
+abd4c031d33a80709d12d3b9c73e60e1a150a9dded822d98dbfb1ea83a51a064  validation/evidence/calibrated/calibrated_discretisation.csv
+8b0f90a66797cec0db302eac49da6ed341196c54b7b79ae7722e00ef4db6b743  validation/evidence/calibrated/calibrated_experiment.csv
+6e82de9f9434a4c297c1090683509cc52986917dd7ef60edb6dfdd1b3362c80d  validation/evidence/calibrated/calibrated_pitch_summary.csv
+80212cc8d186872e122a0479c29f2eab9645626f933e8f57b12222940d51f4e7  validation/evidence/calibrated/calibrated_summary.csv
+19dea55f95e6a0a18f96fc3e9a33462cda645003b221b253265af54d1f4d792a  validation/evidence/calibrated/full_pipeline/channels_B/summary.csv
+6e5907347021285ed196120e1c623af4b4c03618238806606041148e3c3034ed  validation/evidence/calibrated/full_pipeline/ellipsoids_B/summary.csv
+ce498b19b80cc8cca0569db15f0bd9b5e61af443556bec6b9545fa6e3db0df3a  validation/evidence/calibrated/full_pipeline/lamella_B/summary.csv
+1c1562ecf3e6f4f1470e8e7fdef29d5d083dec8749132cfa3863353227ba94d8  validation/evidence/calibrated/full_pipeline/lamella_C/summary.csv
+63d6ef6b09221cf657945e35fe6469bb255b12768490f33406e1d146842b99d1  validation/evidence/calibrated/full_pipeline/network_B/summary.csv
+0251e7d9434d4a1be1ea3615bdea17111a50c1a13ba2983b99744240320d4c59  validation/evidence/calibrated/full_pipeline/spheres_B/summary.csv
+1f80e4caac9c2bb26808819979a4dab784582ef4b006fb494d1edc21295ad7fb  validation/evidence/calibrated/integrated_comparison.csv
+1851c28e0fdfbbd5600ac78fcb9008c31eea391c50d621c84f6c7915ce7e2ef9  validation/evidence/colour_nominal_comparison.csv
+6ca5342e9495bc44b3f698bb788cfb5e4e82de741c08129ff6231f9365d7288b  validation/evidence/colour_summary.csv
+d7d0b948c0d28d5f1ebc3373c7f10cb88efbfb2c7b90f0e4bdf63792b94e6311  validation/evidence/comparison_summary.json
+4c344f025c69101dcb941d0fd5894032ba839deff5d0130f53f66768c0c0262f  validation/evidence/development_legacy/jpeg_metrics.csv
+bb1ccf8e1d321587fe198b1bddb9788b3b78b6f49227678019d0cf6ffae41f2c  validation/evidence/development_legacy/jpeg_widths.csv
+af5b6e39f33a51aa55d5d47bd3884b28b430ca4a9aa1bf75569e19d2fffd4f4f  validation/evidence/development_subpixel/jpeg_metrics.csv
+edf501f34a781a0c71745e9cec7c92be0737dfb1053910d3a69ef0466b835a25  validation/evidence/development_subpixel/jpeg_widths.csv
+51a4b66375e7c7232a144bf2fde896a47ca06ed0c601448751d4c3dd9f5739be  validation/evidence/development_subpixel/vox_metrics.csv
+eb0d19395811b0d9952fb55753efb1511983e9ebe64581cfedbaea3631aa487c  validation/evidence/full_ct_all_cases.csv
+4684c48a5a44c36df4fa1f63f9fd4fc218593f40abd0f87205f0d7e4480bdaa4  validation/evidence/full_ct_split_summary.csv
+35c6c6527abcbcfe855ed388e8d2ae10a8f06e026d070c64848cfc1ca5ab82e6  validation/evidence/historical_development/jpeg_legacy_metrics.csv
+bb1ccf8e1d321587fe198b1bddb9788b3b78b6f49227678019d0cf6ffae41f2c  validation/evidence/historical_development/jpeg_legacy_widths.csv
+af5b6e39f33a51aa55d5d47bd3884b28b430ca4a9aa1bf75569e19d2fffd4f4f  validation/evidence/historical_development/jpeg_subpixel_metrics.csv
+edf501f34a781a0c71745e9cec7c92be0737dfb1053910d3a69ef0466b835a25  validation/evidence/historical_development/jpeg_subpixel_widths.csv
+2540fbb5454f0904afe871057a27d457143425f98efa0f405a5eca5652bc599e  validation/evidence/historical_development/vox_known_metrics.csv
+4096ba06ff392e577ec7f270644482372c04851c79ae94eb457549864323edc3  validation/evidence/historical_test/jpeg_metrics.csv
+4861c2b8150dd1e0db3a10e304620d7b44350a1ab08b271442e3142597bce024  validation/evidence/historical_test/jpeg_widths.csv
+48a9ceea9ecd35c527f28a4909be1393138abae3f08e98b6ebae98a73c20ae8b  validation/evidence/historical_test/vox_metrics.csv
+4096ba06ff392e577ec7f270644482372c04851c79ae94eb457549864323edc3  validation/evidence/research_test/jpeg_metrics.csv
+4861c2b8150dd1e0db3a10e304620d7b44350a1ab08b271442e3142597bce024  validation/evidence/research_test/jpeg_widths.csv
+1db51909aa12f96ebcb32a5bb3982ccd325aeeb2a8670e12446a346eb4c09c9c  validation/evidence/research_test/vox_metrics.csv

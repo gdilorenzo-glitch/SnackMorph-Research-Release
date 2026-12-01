@@ -4,6 +4,8 @@ SPDX-License-Identifier: AGPL-3.0-only
 
 The original software and accompanying documentation in this version are licensed
 under the GNU Affero General Public License, version 3 only; see LICENSE.txt.
+The original synthetic data files expressly identified in DATA_LICENSE.txt
+are separately licensed under CC BY 4.0, not under the software licence.
 This notice does not change the licences of third-party components or dependencies,
 or revoke any validly granted rights under previous versions.
 No rights in third-party materials are granted by this notice.

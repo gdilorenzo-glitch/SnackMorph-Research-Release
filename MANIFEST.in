@@ -1,4 +1,4 @@
-include CITATION.cff requirements-tested.txt COPYRIGHT.txt LICENSE.txt
+include CITATION.cff requirements-tested.txt COPYRIGHT.txt LICENSE.txt DATA_LICENSE.txt
 recursive-include docs *.md
 recursive-include examples/demo *.csv *.jpg *.vox *.json *.npy
 recursive-include validation *.py *.md *.json *.csv *.txt
